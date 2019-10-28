@@ -105,6 +105,8 @@ And a UART analyzer displaying messages printed by the software and allowing to 
 
 ![UART](screen_shots/litex_zephyr_uart.png)
 
+For more information on simulating LiteX in Renode (including advanced usage) see [the Renode page on the LiteX BuildEnv wiki](https://github.com/timvideos/litex-buildenv/wiki/Renode).
+
 ### Running on Arty Board
 
 Execute the following command:
