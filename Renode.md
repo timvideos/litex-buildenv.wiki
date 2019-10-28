@@ -1,8 +1,14 @@
-# Running test firmware in Renode
+[Renode](http://renode.io) is a development framework which accelerates IoT and embedded systems development by letting you simulate physical hardware systems - including both the CPU, peripherals, sensors, environment and wired or wireless medium between nodes.
 
-You can use [Renode](http://renode.io) to emulte LiteX and run [[firmware]] without an actual hardware.
+It lets you run, debug and test unmodified embedded software on your PC - from bare System-on-Chips, through complete devices to multi-node systems.
 
-Currently VexRiscv and PicoRV32 cores are supported.
+# Running firmware in Renode
+
+You can use Renode to simulate LiteX and run [[firmware]] without an actual hardware.
+
+Currently supported cores are:
+* VexRiscv,
+* PicoRV32.
 
 
 ## Download, Configure and Enter the Build Environment
@@ -25,8 +31,7 @@ export TARGET=net
 source scripts/enter-env.sh
 ```
 
-
-## Boot over the network
+## Start the simulation 
 
 Once you are in the Build Environment, type:
 ```
@@ -39,24 +44,35 @@ The script will:
 * build bios and the selected firmware for the configured platform,
 * generate Renode configuration file based on LiteX configuration and save it in `build/arty_net_vexriscv/renode/litex_buildenv.repl`,
 * generate Renode script and save it in `build/arty_net_vexriscv/renode/litex_buildenv.resc`,
-* create the TAP interface (shared between the host and Renode) - might require `sudo` permissions,
+* run Renode with the generated scripts.
+
+### Boot over the network
+
+By default `./scripts/build-renode.sh` will configure the simulation for `netboot`:
+* create the TAP interface (used to communicate between the host and Renode) - might require `sudo` permissions,
 * start the tftp server on that interface.
 
 If you need to manually stop or start the tftp server (e.g. after a reboot), then you can use:
 ```
-(LX P=arty C=vexriscv) $ make tftpd_stop          # Stop any previously run tftp server
-(LX P=arty C=vexriscv) $ make tftpd_start         # Start the tftp server again
+(LX P=arty C=vexriscv) $ make tftpd_stop     # Stop any previously run tftp server
+(LX P=arty C=vexriscv) $ make tftpd_start    # Start the tftp server again
 ```
 
-If you have a cloned repository of Renode you want to use, set `RENODE_BIN` environment variable before running the script:
+### Boot from flash
+
+If you want to test booting from flash, set `RENODE_NETWORK` environment variable to `none` before running `scripts/build-renode.sh`:
 ```
-export RENODE_BIN=/path/to/my/renode/clone/output/bin/Release/Renode.exe
+(LX P=arty C=vexriscv) $ export RENODE_NETWORK=none
 (LX P=arty C=vexriscv) $ ./scripts/build-renode.sh
 ```
 
+When using this configuration, generated Renode script will load firmware binary directly to flash and `TAP` interface and `tftp` server will not be needed.
+
+## Interact with the simulation
+
 As a result of running **<code>./scripts/build-renode.sh</code>** you should see two windows.
 
-The one with the Renode logo is called monitor and is used to manage the emulation:
+The one with the Renode logo is called monitor and is used to manage the simulation:
 
 [[screen_shots/renode_monitor.png]]
 
@@ -148,6 +164,25 @@ Telnet listening on port 23
 H2U 00:00:00>
 ```
 
-If you want to quit the emulation, just type `q` in the monitor window.
+If you want to quit the simulation, just type `q` in the monitor window.
 
+## Advanced usage
 
+### Using a local copy of Renode
+
+If you have a local copy of Renode you want to use, set `RENODE_BIN` environment variable before running the script:
+```
+export RENODE_BIN=/path/to/my/renode/Renode.exe
+(LX P=arty C=vexriscv) $ ./scripts/build-renode.sh
+```
+
+### Modifying generated scripts
+
+If you want to alter the automatically generated scripts, go to `build/arty_net_vexriscv/renode` and check `litex_buildenv.resc`/`litex_buildenv.repl` files.
+
+To run Renode with the modified version of scripts **do not** use `./scripts/build_renode.sh` (as it would overwrite your changes), but rather execute Renode directly passing the modified `resc` script as an argument:
+```
+build/renode/renode build/arty_net_vexriscv/renode/litex_buildenv.resc
+```
+
+You can also copy the generated scripts to a different location to avoid a risk of accidental overwrite.
