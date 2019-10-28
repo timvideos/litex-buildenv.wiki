@@ -57,6 +57,8 @@ Note that the above operation might take a while.
 
 ### Loading the gateware onto the FPGA
 
+Follow [the instructions in this section](https://github.com/antmicro/litex-buildenv/wiki/HowTo-LCA2018-FPGA-Miniconf#download--setup-udev-rules) to setup `udev` rules needed to enable access to the USB device.
+
 Once you have a synthesized gateware, load it onto the FPGA with:
 
 ```bash
