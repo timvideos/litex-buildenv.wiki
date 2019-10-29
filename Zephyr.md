@@ -29,7 +29,7 @@ The SDK will be installed in `zephyr_sdk` folder located under `build/arty_base_
 
 ### Enter the Build Environment and build Zephyr
 
-Follow [the instructions in this section](https://github.com/antmicro/litex-buildenv/wiki/HowTo-LCA2018-FPGA-Miniconf#download--setup-udev-rules) to setup `udev` rules needed to enable access to the USB device.
+Follow [the instructions in this section](https://github.com/timvideos/litex-buildenv/wiki/HowTo-LCA2018-FPGA-Miniconf#download--setup-udev-rules) to setup `udev` rules needed to enable access to the USB device.
 
 Once udev rules are set up and the environment is configured, enter it and build the firmware:
 ```bash
