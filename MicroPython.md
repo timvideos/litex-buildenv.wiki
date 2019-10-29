@@ -22,7 +22,9 @@ export FIRMWARE=micropython
 
 ### Enter the Build Environment and build MicroPython
 
-Once the environment is configured, enter it and build the firmware:
+Follow [the instructions in this section](https://github.com/antmicro/litex-buildenv/wiki/HowTo-LCA2018-FPGA-Miniconf#download--setup-udev-rules) to setup `udev` rules needed to enable access to the USB device.
+
+Once udev rules are set up and the environment is configured, enter it and build the firmware:
 
 ```bash
 
@@ -56,8 +58,6 @@ make gateware
 Note that the above operation might take a while.
 
 ### Loading the gateware onto the FPGA
-
-Follow [the instructions in this section](https://github.com/antmicro/litex-buildenv/wiki/HowTo-LCA2018-FPGA-Miniconf#download--setup-udev-rules) to setup `udev` rules needed to enable access to the USB device.
 
 Once you have a synthesized gateware, load it onto the FPGA with:
 
