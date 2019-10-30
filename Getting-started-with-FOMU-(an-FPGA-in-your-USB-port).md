@@ -22,6 +22,7 @@ The workshop files are available in the [Teardown 2019 Workshop](https://fomu.im
 - [Risc-V Toolchain](https://www.sifive.com/boards/) - [CentOS](https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.2.0-2019.02.0-x86_64-linux-centos6.tar.gz) or [Ubuntu](https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.2.0-2019.02.0-x86_64-linux-ubuntu14.tar.gz)
 - [Synthesis Tools](https://github.com/xobs/toolchain-nextpnr-ice40/) - [Linux](https://github.com/im-tomu/fomu.im/releases/download/td19/yosys-icestorm-nextpnr-linux_x64.0.1.tar.gz)
 - dfu-util - `yum install dfu-util` or  `apt install dfu-util`
+- udev rules installed as documented in the [tomu workshop](https://github.com/im-tomu/fomu-workshop#linux-only-setting-udev-permissions)
 
 #### Mac
 
