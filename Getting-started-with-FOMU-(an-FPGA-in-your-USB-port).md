@@ -21,14 +21,14 @@ The workshop files are available in the [Teardown 2019 Workshop](https://fomu.im
 
 - [Risc-V Toolchain](https://www.sifive.com/boards/) - [CentOS](https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.2.0-2019.02.0-x86_64-linux-centos6.tar.gz) or [Ubuntu](https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.2.0-2019.02.0-x86_64-linux-ubuntu14.tar.gz)
 - [Synthesis Tools](https://github.com/xobs/toolchain-nextpnr-ice40/) - [Linux](https://github.com/im-tomu/fomu.im/releases/download/td19/yosys-icestorm-nextpnr-linux_x64.0.1.tar.gz)
-- dfu-util - `yum install dfu-util`{.highlighter-rouge} or  `apt install dfu-util`{.highlighter-rouge}
+- dfu-util - `yum install dfu-util` or  `apt install dfu-util`
 
 #### Mac
 
 - [Risc-V Toolchain](https://www.sifive.com/boards/) - [Mac](https://static.dev.sifive.com/dev-tools/riscv64-unknown-elf-gcc-8.2.0-2019.02.0-x86_64-apple-darwin.tar.gz)
 - [Python 3.7.3](https://www.python.org/downloads/release/python-373/) - [Mac](https://www.python.org/ftp/python/3.7.3/python-3.7.3-macosx10.9.pkg)
 - [Synthesis Tools](https://github.com/xobs/toolchain-nextpnr-ice40/) - [Mac](https://github.com/im-tomu/fomu.im/releases/download/td19/yosys-icestorm-nextpnr-darwin.0.1.tar.gz)
-- dfu-util - `brew install dfu-util`{.highlighter-rouge}
+- dfu-util - `brew install dfu-util`
 
 #### Windows
 
@@ -61,7 +61,7 @@ Repository](https://github.com/im-tomu/fomu-raspbian-packages/tree/master/debian
 
 ### TOMU Firmware
 
-- [Foboot v1.8.1 Prebuilt Binaries (`evt-installable.dfu`{.highlighter-rouge})](https://github.com/im-tomu/foboot/tree/master/releases/v1.8.1)
+- [Foboot v1.8.1 Prebuilt Binaries (`evt-installable.dfu`)](https://github.com/im-tomu/foboot/tree/master/releases/v1.8.1)
 
 ```bash
 dfu-util -l
