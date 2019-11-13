@@ -29,12 +29,16 @@ Once udev rules are set up and the environment is configured, enter it and build
 ```bash
 
 source scripts/enter-env.sh
-./scripts/build-micropython.sh
+SKIP_IMAGE=1 ./scripts/build-micropython.sh
 ```
 
 MicroPython sources, available for further modification, will be cloned to `third_party/micropython`.
 
-The script will then build the MicroPython binary and prepare a firmware image suitable for flashing.
+The script will then build the MicroPython binary.
+
+Setting `SKIP_IMAGE` to 1 informs the script not to generate the flash image after building the MicroPython binary.
+Since the flash image contains all necesasary binaries and a gateware, generating it requires to synthetize the project first (which is time consuming and requires the Vivado software).
+This is not needed, though, when running the simulation in Renode. The gateware can be generated later (if needed) as described in the following section.
 
 As a result you will find `firmware.bin` in the `build/arty_base_vexriscv/software/micropython` directory.
 
