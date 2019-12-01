@@ -4,7 +4,7 @@
 ### Step 1 - If your board requires a proprietary toolchain, install that.
 
   * Spartan 6 based boards require [[Xilinx ISE]]. 
-    Xilinx ISE is a propitary toolchain which *must be installed manually*.
+    Xilinx ISE is a proprietary toolchain which *must be installed manually*.
 
     This is *most* boards, including
      - MimasV2,
@@ -14,7 +14,7 @@
      - minispartan6/minispartan6+
 
   * "Series 7" based boards require [[Xilinx Vivado]].
-    Xilinx Vivado is a propitary toolchain which *must be installed manually*.
+    Xilinx Vivado is a proprietary toolchain which *must be installed manually*.
 
     These boards include;
      - NeTV2,
@@ -23,7 +23,7 @@
 
   * TODO: Cyclone V based boards require [[Quartus Prime]]
 
-    Intel Quartus Prime (was Altera Quatrus II) is a propitary toolchain which *must be installed manually*.
+    Intel Quartus Prime (was Altera Quatrus II) is a proprietary toolchain which *must be installed manually*.
 
     These boards include;
      - De0 Nano
