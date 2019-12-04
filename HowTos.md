@@ -56,6 +56,7 @@ How to run Linux on a RISC-V soft core on a;
 
 #### Specific Boards
 
+ * [Pano Logic G2](HowTo-Linux-on-Pano-Logic-G2)
  * (TODO) [Digilent Arty Board](HowTo-Linux-RISCV-on-a-Digilent-Arty-A7)
  * (TODO) [Digilent Atlys Board](HowTo-Linux-RISCV-on-a-Digilent-Atlys)
  * (TODO) [Digilent Nexys Video](HowTo-Linux-RISCV-on-a-Digilent-Nexys-Video)
@@ -66,6 +67,12 @@ How to run Linux on a RISC-V soft core on a;
  * (TODO) [On Xilinx Artix 7 based Boards](HowTo-Linux-RISCV-Artix7-Boards)
  * (TODO) [On Xilinx Spartan 6 based Boards](HowTo-Linux-RISCV-Artix7-Boards)
  * (TODO) [On ECP5 based Boards](HowTo-Linux-RISCV-ECP5-Boards)
+
+## HDMI2PCIe
+
+How to run HDMI2USB firmware with PCIe link
+
+ * [NeTV2](HowTo-HDMI2PCIe-on-NeTV2)
 
 <br>
 <br>
