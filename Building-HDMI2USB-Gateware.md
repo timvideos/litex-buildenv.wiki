@@ -7,7 +7,7 @@
 ```
 git clone https://github.com/timvideos/HDMI2USB-litex-firmware.git
 cd HDMI2USB-litex-firmware
-sudo scripts/download-env-root.sh
+export PLATFORM=opsis    # Or atlys
 scripts/download-env.sh
 ```
 
