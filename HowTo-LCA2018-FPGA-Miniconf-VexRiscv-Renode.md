@@ -160,7 +160,7 @@ sys     0m20,858s
 
 **NOTE:** To use flow with Yosys and Vivado use:
 ```
-(LX P=arty C=vexriscv) $ make gateware MAKE_LITEX_EXTRA_CMDLINE="--build-option synth_mode yosys"
+(LX P=arty C=vexriscv) $ MAKE_LITEX_EXTRA_CMDLINE="--build-option synth_mode yosys" make gateware
 ```
 
 **NOTE:** Get a segfault? Check dmesg for mention of `vsyscall`s. If you see them, reboot with the `vsyscall=emulate` kernel option.
