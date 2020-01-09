@@ -14,6 +14,7 @@ scripts/download-env.sh
 ### Building HDMI2USB
 ```
 export PLATFORM=opsis
+export TARGET=hdmi2usb
 source scripts/enter-env.sh
 make gateware
 make image
@@ -26,3 +27,13 @@ To flash to a plugged in device:
 ```
 make flash
 ```
+
+### Notes
+
+May also be necessary to set the CPU:
+
+```
+export CPU=lm32
+```
+
+which used to be the default CPU, but the default CPU is now `vexriscv` which hasn't been tested much with HDMI2USB.  If doing that, set `CPU=lm32` *both* when running `scripts/download-env.sh` and when building/installing (otherwise the wrong tools will be installed, or the wrong version will be installed).
