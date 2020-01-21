@@ -10,7 +10,7 @@ ISE has been end of lifed by Xilinx and is no longer supported. The newer [[Xili
 
 The Xilinx ISE toolchain is **6GB** and **will take many hours to download**. 
 
- * Download ISE Design Suite, 14.7 (Full Installer for Linux, TAR/GZIP 6.09 GB, MD5 Sum: e8065b2ffb411bb74ae32efa475f9817) from [http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools.html]
+ * Download ISE Design Suite, 14.7 (Full Installer for Linux, TAR/GZIP 6.09 GB, MD5 Sum: e8065b2ffb411bb74ae32efa475f9817) from https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/archive-ise.html
 
  * Install into the default location in /opt (requires X11 GUI):
   ```
