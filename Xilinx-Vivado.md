@@ -74,6 +74,8 @@ We only need the minimal features -- untick all but the following:
  * Devices / Production Devices / 7 Series / <all>
 
 ["Installing Vivado screen shots"](Xilinx-Vivado-screen-shots)
+
+You may need to install `libtinfo5` for it to work.
 <br><br><br>
 
 ## Setting up a license
