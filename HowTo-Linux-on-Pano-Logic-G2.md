@@ -2,12 +2,19 @@
 
 ## Introduction
 
-This how-to guide is for people who want to run Linux on Pano Logic G2 devices.
+This how-to guide is for people who want to run Linux on Pano Logic G2 devices using LiteX BuildEnv.
 
 You will need:
 
-* A laptop running Linux or a VM.
-* Valid ISE license for the XC6SLX100/XC6SLX150 chip, the easiest way of obtaining it is to download the Xilinx ISE for Windows 10 which should come with a license for that part.
+* A PC running Linux natively or in a VM.
+* Xilinx ISE with support for the XC6SLX100/XC6SLX150 chip, there are three ways to obtain it (all of them involve a valid Xilinx account):
+
+  * download a [VM image](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_ISE_S6_Win10_14.7_ISE_VMs_0206_1.zip) from the Xilinx website
+  * get the Xilinx ISE for Windows 10 with the free Webpack license
+  * get the Xilinx ISE for Linux with a regular (non-free) Xilinx license 
+
+  All of these options should come with a valid license for the FPGA part on the Pano Logic G2. Note that a standard Webpack ISE download for Linux will most probably not support this part (please use the VM instead). Note the large download size (e.g. the VM is 6.9 GB).
+
 * [JTAG adapter](https://tomverbeure.github.io/pano/logic/2018/12/03/Pano-logic-JTAG-First-Contact.html)
 * USB-UART adapter.
 
@@ -15,7 +22,7 @@ All shell commands in this guide use `bash`.
 
 ## Gateware and Firmware
 
-To build [[Gateware]] for the board you need to use the `pano_logic_g2` platform and the `base` target.
+To build [[Gateware]] for the board you need to use the `pano_logic_g2` platform and the `base` target of LiteX BuildEnv.
 On top of that you should use VexRiscv [[Soft CPU]] with `CPU_VARIANT=linux` and `BUILD_BUILDROOT=1` exported.
 
 After building the [[Gateware]] you can use `./scripts/build-linux.sh` to build a custom RootFS and Linux kernel for the board.
