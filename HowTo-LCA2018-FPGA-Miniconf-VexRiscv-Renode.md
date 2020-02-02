@@ -382,8 +382,7 @@ sys     0m18,754s
 
 After the build has completed, you should have a **<code>firmware.bin</code>** inside the <strong><code>build/arty_net_vexriscv.linux/software/linux</code></strong> directory.
 
-**<span style="color:#ff0000;">Please make sure the number shown \
- in red <span style="text-decoration:underline;"><span style="color:#ff0000;">above<span style="color:#ff0000;"> is less than 5 minutes.</span></span></span></span>**
+**<span style="color:#ff0000;">Please make sure the number shown next to 'user' is less than 5 minutes.</span></span></span></span>**
 
 ## Run Linux in Renode
 
