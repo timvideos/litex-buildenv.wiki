@@ -27,12 +27,13 @@ From the download page click through to download the `Xilinx_Vivado_SDK_2017.3_1
 
 currently it is 2 files:
 
- * [Vivado HLx 2018.2: All OS installer Single-File Download (TAR/GZIP - 17.11 GB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Vivado_SDK_2018.2_0614_1954.tar.gz) MD5: e878f870bb9d1dfc882b005550cfdbef
- * [Vivado HLx 2018.2 Update 1 (TAR/GZIP - 5.76 GB)](https://www.xilinx.com/member/forms/download/xef.html?filename=Xilinx_Vivado_SDx_Update_2018.2.1_0726_1815.tar.gz) MD5: 99a30a0023b55a06d78797d54ba509aa
+ * Vivado Design Suite - HLx Editions - 2019.2  Xilinx_Vivado_2019.2_1106_2127.tar.gz
+
+ * Vivado Design Suite - HLx Editions Update 1 - 2019.2 Xilinx_Vivado_Vitis_Update_2019.2.1_1205_0436.tar.gz
 
 Once downloaded, untar the file and follow the ["Installing Vivado"](#installing-vivado) instructions, below.
 
-### Option 2 - Linux-only install
+### Option 2 - Linux-only install (this section not updated to 2019.2, ymmv)
 
 **100MiB initial download, allows you to select specific features -- do this if you're downloading from scratch.**
 
@@ -67,7 +68,7 @@ We only need the minimal features -- untick all but the following:
  * Design Tools / Vivado Design Suite / Vivado
  * Devices / Production Devices / 7 Series / <all>
 
-["Installing Vivado screen shots"](Xilinx-Vivado-screen-shots)
+["Installing Vivado screen shots"](Xilinx-Vivado-screen-shots) (Older version, should be the same...)
 
 You may need to install `libtinfo5` for it to work.
 
