@@ -7,13 +7,9 @@ You will also need the free WebPack license.
 
 Vivado does not support the Spartan 6 or Spartan 3 series of parts (such as found on the Atlys. MimasV2 and Opsis boards), for these FPGAs you will need to use [[Xilinx ISE]] instead.
 
-<br><br><br>
-
 # Download & Install Vivado
 
 The Xilinx Vivado toolchain is 24GB and **will take many hours to download**. 
-
-<br><br><br>
 
 ## Downloading Vivado
 
@@ -47,8 +43,6 @@ The online install is called "Linux self-extracting Web Installer". From the dow
 
 Unpack this to get a shell script -- `Xilinx_Vivado_SDK_2017.3_1005_1_Lin64.bin`, run `chmod +x` the .bin file and follow the ["Installing Vivado"](#installing-vivado) instructions.
 
-<br><br><br>
-
 ## Installing Vivado
 
 Vivado can be installed to any path that has enough free space. 
@@ -76,7 +70,6 @@ We only need the minimal features -- untick all but the following:
 ["Installing Vivado screen shots"](Xilinx-Vivado-screen-shots)
 
 You may need to install `libtinfo5` for it to work.
-<br><br><br>
 
 ## Setting up a license
 
@@ -85,8 +78,6 @@ You will need to create a Xilinx account in order to obtain a license, after you
 You will need to generate the license of type: *Vivado Design Suite: HL WebPACK 2015 and Earlier License*. If you have previously generated a license you should be able to find it somewhere on this page too.
 
 This license will be emailed to you, copy the file to `~/.Xilinx/Xilinx.lic`.
-
-<br><br><br>
 
 # Ensure the License Works -- Using Vivado GUI
 
