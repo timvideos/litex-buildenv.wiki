@@ -10,11 +10,15 @@ Screen shots were taken from Vivado_SDK_2018.2, but are applicable to .3 also.
 
 ![dir](screen_shots/5_dir.png)
 
-![summary](screen_shots/7_summary.png)
+![summary](screen_shots/6_summary.png)
 
-![progress_bar_graphs](screen_shots/6_progress_bar_graphs.png)
+![progress_bar_graphs](screen_shots/7_progress_bar_graphs.png)
 
-(update not needed for Vivado_SDK_2018.3)
+![complete](screen_shots/8_complete.png)
+
+![update_available](screen_shots/9_update_available.png)
+
+(update for Vivado_SDK_2019.2.1)
 
 ![update1](screen_shots/A1_update1.png)
 
