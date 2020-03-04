@@ -158,7 +158,7 @@ sys     0m20,858s
 (LX P=arty C=vexriscv) $
 ```
 
-**Please make sure the real time shown above is less than 15 minutes!**
+**Please make sure the real time shown above is less than 15 minutes. If this takes more than that, you're going to spend a lot of time 'compiling' which might be frustrating and cause you take more than a day to get through the whole tutorial.**
 
 **NOTE:** To use flow with Yosys and Vivado use:
 ```
@@ -379,7 +379,7 @@ sys     0m18,754s
 (LX P=arty C=vexriscv.linux F=linux) $
 ```
 
-**<span style="color:#ff0000;">Please make sure the number shown next to 'user' is less than 5 minutes.</span></span></span></span>**
+**<span style="color:#ff0000;">Please make sure the number shown next to 'user' is less than 5 minutes. If this takes more than that, you're going to spend a lot of time 'compiling' which might be frustrating and cause you take more than a day to get through the whole tutorial.</span></span></span></span>**
 
 After the build has completed, you should have a **<code>firmware.bin</code>** inside the <strong><code>build/arty_net_vexriscv.linux/software/linux</code></strong> directory.
 
