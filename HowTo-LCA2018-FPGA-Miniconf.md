@@ -166,7 +166,7 @@ sys     1m47.932s
 (LX P=arty C=mor1kx) $
 ```
 
-**Please make sure the real time shown above is less than 15 minutes!**
+**Please make sure the real time shown above is less than 15 minutes. If this takes more than that, you're going to spend a lot of time 'compiling' which might be frustrating and cause you take more than a day to get through the whole tutorial.**
 
 After the build has completed, you should have a **<code>top.bin</code>** inside the <strong><code>build/arty_net_mor1kx/gateware</code></strong> directory. See example below;
 ```
@@ -368,7 +368,7 @@ sys	0m15.816s
 (LX P=arty C=mor1kx.linux F=linux) $
 ```
 
-**Please make sure the real time shown above is less than 5 minutes!**
+**Please make sure the real time shown above is less than 5 minutes. If this takes more than that, you're going to spend a lot of time 'compiling' which might be frustrating and cause you take more than a day to get through the whole tutorial.**
 
 After the build has completed, you should have a **<code>firmware.bin</code>** inside the <strong><code>build/arty_net_mor1kx.linux/software/linux</code></strong> directory.
 
