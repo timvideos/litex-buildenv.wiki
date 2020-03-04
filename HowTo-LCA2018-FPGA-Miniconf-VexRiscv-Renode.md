@@ -158,6 +158,8 @@ sys     0m20,858s
 (LX P=arty C=vexriscv) $
 ```
 
+**Please make sure the real time shown above is less than 15 minutes!**
+
 **NOTE:** To use flow with Yosys and Vivado use:
 ```
 (LX P=arty C=vexriscv) $ MAKE_LITEX_EXTRA_CMDLINE="--build-option synth_mode yosys" make gateware
@@ -198,8 +200,6 @@ ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
 After the build has completed, you should have a **<code>image-gateware+bios+firmware.bin</code>** inside the <strong><code>build/arty_net_vexriscv/</code></strong> directory.
 
 **Building the gateware will be run multiple times during the miniconf.** It will be impossible to complete the tasks required during the day if this process takes too long. There is also no form of "incremental" build for FPGA gateware at the moment.
-
-**<span style="color:#ff0000;">Please make sure the number shown in red <span style="text-decoration:underline;"><span style="color:#ff0000;">above<span style="color:#ff0000;"> is less than 15 minutes<span style="color:#ff0000;">! </span></span></span></span></span>**
 
 
 ## Try running test firmware in Renode
@@ -350,7 +350,7 @@ sudo zypper in git gcc ncurses-devel libopenssl-devel ctags cscope
 
 ### Doing the build of Linux
 
-Enter the environment and run the `./scripts/build-linux.sh`, notice the two new exports in red!
+Enter the environment and run the `./scripts/build-linux.sh`, notice the two new exports: `CPU_VARIANT=linux` and `FIRMWARE=linux`!
 
 **Note:** If you already have a local Linux git checkout, you can make this step faster by doing a "`export LINUX_GITLOCAL=<.git directory of Linux checkout>`" - otherwise the script below will clone you a new Linux repo from scratch.
 
@@ -379,10 +379,10 @@ sys     0m18,754s
 (LX P=arty C=vexriscv.linux F=linux) $
 ```
 
+**<span style="color:#ff0000;">Please make sure the number shown next to 'user' is less than 5 minutes.</span></span></span></span>**
 
 After the build has completed, you should have a **<code>firmware.bin</code>** inside the <strong><code>build/arty_net_vexriscv.linux/software/linux</code></strong> directory.
 
-**<span style="color:#ff0000;">Please make sure the number shown next to 'user' is less than 5 minutes.</span></span></span></span>**
 
 ## Run Linux in Renode
 
@@ -601,7 +601,9 @@ You have been provided a USB Hub with an inbuilt Ethernet controller for connect
 
 Debian uses /etc/network/interfaces to control static configurations.
 
-Add the following to your  **<code>/etc/network/interfaces</code>** file. <strong>Note:</strong> Your interface name (shown in <strong><code>red</code></strong>) is unique to each USB hub. Make sure you are using your own value.
+Add the following to your  **<code>/etc/network/interfaces</code>** file. 
+
+<strong>Note:</strong> Your interface name (`enx00e04c680b24` in the example below) is unique to each USB hub. Make sure you are using your own value.
 
 
 ```
@@ -648,7 +650,9 @@ sudo ifup enx00e04c680b24
 
 Redhat / Fedora uses `/etc/sysconfig/network-scripts/ifcfg-INTERFACE` script files to control static network interface configurations.
 
-Create an <code>/etc/sysconfig/network-scripts/ifcfg-<strong>enx00e04c680b24</strong></code> file. <strong>Note:</strong> Your interface name (shown in <strong><code>red</code></strong>) is unique to each USB hub. Make sure you are using your own value in the name of the file, and below.
+Create an <code>/etc/sysconfig/network-scripts/ifcfg-<strong>enx00e04c680b24</strong></code> file.
+
+<strong>Note:</strong> Your interface name (`enx00e04c680b24` in the example below) is unique to each USB hub. Make sure you are using your own value in the name of the file, and below.
 
 ```
     DEVICE=enx00e04c680b24
@@ -694,7 +698,9 @@ sudo ifup enx00e04c680b24
 
 ### Manual Network Configuration
 
-If you don't have network manager installed, you can just manually configure the network interface using ifconfig or ip. **Note:** Your interface name (shown in **<code>red</code>**) is unique to each USB hub. Make sure you are using your own value.
+If you don't have network manager installed, you can just manually configure the network interface using ifconfig or ip.
+
+**Note:** Your interface name (`enx00e04c680b24` in the example below) is unique to each USB hub. Make sure you are using your own value.
 
 Using ifconfig
 ```
