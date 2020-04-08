@@ -143,8 +143,8 @@ Start an ftp server:
 
 ```bash
 
-make tfptf
-make tftp_start
+make tftp
+make tftpd_start
 ```
 
 Connect to the board:
