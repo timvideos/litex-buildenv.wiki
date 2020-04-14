@@ -6,6 +6,7 @@ This how-to guide is for people who want to run Linux on Pano Logic G2 devices u
 
 You will need:
 
+* A second generation Panologic thin client (the one with a DVI port).  Currently only the XC6SLX150 based versions are supported.
 * A PC running Linux natively or in a VM.
 * Xilinx ISE with support for the XC6SLX100/XC6SLX150 chip, there are three ways to obtain it (all of them involve a valid Xilinx account):
 
@@ -18,6 +19,7 @@ You will need:
 * [JTAG adapter](https://tomverbeure.github.io/pano/logic/2018/12/03/Pano-logic-JTAG-First-Contact.html)
 * USB-UART adapter.
 
+
 All shell commands in this guide use `bash`.
 
 ## Gateware and Firmware
@@ -25,7 +27,10 @@ All shell commands in this guide use `bash`.
 To build [[Gateware]] for the board you need to use the `pano_logic_g2` platform and the `base` target of LiteX BuildEnv.
 On top of that you should use VexRiscv [[Soft CPU]] with `CPU_VARIANT=linux` and `BUILD_BUILDROOT=1` exported.
 
-After building the [[Gateware]] you can use `./scripts/build-linux.sh` to build a custom RootFS and Linux kernel for the board.
+After building the [[Gateware]] you can use `./scripts/build-linux.sh` to build a custom RootFS and Linux kernel for the board.  
+
+The Linux build script requires the device tree compiler (dtc) which you may need to install if you don't already have it.  
+For Ubuntu: `sudo apt install device-tree-compiler`
 
 That should generate the following files:
 
