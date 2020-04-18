@@ -4,4 +4,3 @@ Tools for parsing the output from Xilinx's ISE tools.
  * https://github.com/leaflabs/xmsgs-tools
  * https://github.com/Elphel/vdt-plugin/blob/master/parsers/parser_ise.py
 
-See also https://github.com/timvideos/HDMI2USB/issues/77
