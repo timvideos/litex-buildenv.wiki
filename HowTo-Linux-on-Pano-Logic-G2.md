@@ -49,11 +49,15 @@ been found to work well.
 
 By default the UART is accessed via 2 DDC pins on the DVI connector:
 
-| DVI Signal  | PCB Pin    | Cable Pin | Serial signal | FPGA Pin |
-| ----------- | ---------- | ----------| ------------- | -------- |
-| DDC SDA     | Outside 21 |   7       |   PC -> Pano  |  C17     |
-| DDC SCL     | Outside 20 |   6       |   Pano -> PC  |  C14     |
-| Ground      | Outside 22 |   15      |   Ground      |          |
+| DVI Signal  | PCB Pin    | DVI Pin | VGA Pin | Serial signal | FPGA Pin |
+| ----------- | ---------- | --------| ------- | ------------- | -------- |
+| DDC SDA     | Outside 21 |    7    |   12    |   PC -> Pano  |  C17     |
+| DDC SCL     | Outside 20 |    6    |   15    |   Pano -> PC  |  C14     |
+| Ground      | Outside 22 |    15   |   10    |   Ground      |          |
+
+One **easy** way to make this connection is to use a DVI to HDMI adapter and prototyping jumpers.
+
+[![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2-vga-dcc-serial.png)](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2-vga-dcc-serial.jpg)
 
 Alternately the micro HDMI connector can be used for the UART by exporting `MAKE_LITEX_EXTRA_CMDLINE="-Op uart_connection hdmi"`
 
