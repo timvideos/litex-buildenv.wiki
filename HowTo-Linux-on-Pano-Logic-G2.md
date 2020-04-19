@@ -41,8 +41,29 @@ That should generate the following files:
 
 ## Accessing the serial port
 
-To access the serial console and upload the Linux image you will need to use a USB-UART adapter.
-UART can be accessed via 2 DDC pins on the DVI connector, RX is attached to DDC Data and TX is on DDC Clock.
+To access the serial console and upload the Linux image you will need to use a USB-UART adapter compatible with 5 volt signal levels. 
+
+The default console baud rate is 115200. A different baud rate can be configured by exporting 
+`MAKE_LITEX_EXTRA_CMDLINE="--uart-baudrate <baud rate>"` prior to building the gateware. A baud rate of 1000000 has
+been found to work well.
+
+By default the UART is accessed via 2 DDC pins on the DVI connector:
+
+| DVI Signal  | PCB Pin    | Cable Pin | Serial signal | FPGA Pin |
+| ----------- | ---------- | ----------| ------------- | -------- |
+| DDC SDA     | Outside 21 |   7       |   PC -> Pano  |  C17     |
+| DDC SCL     | Outside 20 |   6       |   Pano -> PC  |  C14     |
+| Ground      | Outside 22 |   15      |   Ground      |          |
+
+Alternately the micro HDMI connector can be used for the UART by exporting `MAKE_LITEX_EXTRA_CMDLINE="Op uart_connection hdmi`
+
+| HDMI Signal | Pin   | Serial signal | FPGA Pin |
+| ----------- | ----- | ------------- | -------- |
+| DDC SCL     |  15   |   PC -> Pano  |  AA21    |
+| DDC SDA     |  16   |   Pano -> PC  |  AB19    |
+| Ground      |  17   |   Ground      |          |
+
+This [page](https://github.com/skiphansen/fpga_test_soc/tree/master/fpga/panologic_g2#serial-port) offers some suggestions on how to connect a serial port to the micro HDMI port.
 
 ## Loading Linux
 
