@@ -55,7 +55,7 @@ By default the UART is accessed via 2 DDC pins on the DVI connector:
 | DDC SCL     | Outside 20 |    6    |   15    |   Pano -> PC  |  C14     |
 | Ground      | Outside 22 |    15   |   10    |   Ground      |          |
 
-One **easy** way to make this connection is to use a DVI to HDMI adapter and prototyping jumpers.
+One **easy** way to make this connection is to use a DVI to VGA adapter and prototyping jumpers.
 
 [![](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2-vga-dcc-serial.png)](https://raw.githubusercontent.com/skiphansen/pano_blocks/master/assets/panog2-vga-dcc-serial.jpg)
 
