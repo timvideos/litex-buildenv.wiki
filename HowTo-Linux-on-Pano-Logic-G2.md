@@ -6,7 +6,7 @@ This how-to guide is for people who want to run Linux on Pano Logic G2 devices u
 
 You will need:
 
-* A second generation Panologic thin client (the one with a DVI port).  Currently only the XC6SLX150 based versions are supported.
+* A second generation Panologic thin client (the one with a DVI port).
 * A PC running Linux natively or in a VM.
 * Xilinx ISE with support for the XC6SLX100/XC6SLX150 chip, there are three ways to obtain it (all of them involve a valid Xilinx account):
 
