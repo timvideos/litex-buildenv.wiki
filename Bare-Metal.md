@@ -23,7 +23,7 @@ TODO
 
 ## Booting from BIOS
 
-There are various ways to load a firmware from the BIOS. Use `litex_term /dev/ttyUSBX --kernel firmware/firmware.bin` (then enter `serialboot` in the BIOS terminal) to load the firmware into the `sram` data segment and run it.
+There are various ways to load a firmware from the BIOS. Use `litex_term /dev/ttyUSBX --kernel firmware/firmware.bin` (then enter `serialboot` in the BIOS terminal) to load the firmware into the `main_ram` data segment and run it.
 
 The firmware can be stored in a non-volatile memory (e.g. SPI flash) to be loaded at startup. During startup, the BIOS will try various boot options (if available), including booting at [`FLASH_BOOT_ADDRESS`]. The `FLASH_BOOT_ADDRESS` can be defined in the SoC:
 ```python
