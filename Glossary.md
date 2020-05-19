@@ -13,6 +13,11 @@
    - firmware which runs on the Cypress FX2 USB interface chip attached to the
      FPGA.
 
+## `platform` verses `target`
+
+ * `platform` is the board configuration (IE generally a board + expansion modules).
+ * `target` is the FPGA System on Chip configuration
+
 ## `Migen`, `MiSoC`, `LiteX` & `LiteXXX`
 
  * `Migen` is the `Python HDL` which allows easy creation of gateware to run on
