@@ -94,8 +94,8 @@ You will need to connect the USB UART to the following pins (marked on TinyFPGA'
 |TinyFPGA|Pmod USBUART|Adafruit Cable  |
 |--------|------------|----------------|
 |G (GND) |Pin 5 (GND) |Black Wire (GND)|
-|1 (TX)  |Pin 3 (RX)  |Green Wire (RX) |
-|2 (RX)  |Pin 2 (TX)  |White Wire (TX) |
+|1 (RX)  |Pin 3 (TX)  |Green Wire (TX) |
+|2 (TX)  |Pin 2 (RX)  |White Wire (RX) |
 
 Below are photos of connections in both cases:
 
