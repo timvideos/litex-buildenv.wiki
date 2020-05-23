@@ -27,6 +27,8 @@ All shell commands in this guide use `bash`.
 To build [[Gateware]] for the board you need to use the `pano_logic_g2` platform and the `base` target of LiteX BuildEnv.
 On top of that you should use VexRiscv [[Soft CPU]] with `CPU_VARIANT=linux` and `BUILD_BUILDROOT=1` exported.
 
+By default the [[Gateware]] is built for the Rev A/B Pano (XC6SLX150 based), if you have a Rev C Pano (XC6SLX100 based) export `MAKE_LITEX_EXTRA_CMDLINE="-Op device xc6slx100"` before building the [[Gateware]].
+
 After building the [[Gateware]] you can use `./scripts/build-linux.sh` to build a custom RootFS and Linux kernel for the board.  
 
 The Linux build script requires the device tree compiler (dtc) which you may need to install if you don't already have it.  
