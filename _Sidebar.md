@@ -68,4 +68,4 @@
    * [[Sim Target]]
 
  * [[Other Topics]]
-   * [[Litex for Hardware Engineers]]
+   * [Litex for Hardware Engineers](https://github.com/enjoy-digital/litex/wiki/LiteX-for-Hardware-Engineers)
