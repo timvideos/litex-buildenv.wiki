@@ -32,4 +32,4 @@ Depending on your connection speed this could take a while to download.
 
 This script will object if you already have cloned the litex-buildenv repo into the same directory before, remove or rename the existing repo if you want to run the script again.
 
-**NOTE: This script requires sudo access (and will ask for your sudo password) to install required software and dependencies. See [scripts/download-env-root.sh](https://github.com/timvideos/litex-buildenv/blob/master/scripts/download-env-root.sh) to see what is installed.**
+**NOTE: This script requires sudo access (and will ask for your sudo password) to install required software and dependencies. See [scripts/download-env-root.sh](https://github.com/timvideos/litex-buildenv/blob/master/scripts/debian-setup.sh) to see what is installed.**
